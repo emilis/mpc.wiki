@@ -105,7 +105,7 @@ _For a possible parser implementation [see this](https://github.com/emilis/mpc/b
 
 ## Further considerations
 
-The current requirement for the allowed characters in _part names_ is vague. This is intentionally so, until a format is found to describe both the purpose and the format of a _part_. Whatever you use, you should definately avoid spaces, periods `.`, slashes `/` and backslashes `\\` in part names.
+The current requirement for the allowed characters in _part names_ is vague. This is intentionally so, until a format is found to describe both the purpose and the syntax of a _part content_. Whatever you use, you should definately avoid spaces, periods `.`, slashes `/` and backslashes `\` in part names.
 
 MPC file format is not intended to be used as a packaging/archiving format. Whatever problems may arise in trying to generate MPC files automaticly will be overriden by the goals of human readability and ease of writing in the further development of this format.
 
