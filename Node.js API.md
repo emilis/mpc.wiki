@@ -109,3 +109,39 @@ Returns an _Object_ with keys for _export names_ and values for _internal names_
 ```javascript
 { publicValueName: "privateValueName" }
 ```
+
+##  Types and Values
+
+### Parser Options
+
+An _Object_ with keys similar to the options of the [command-line utility](CLI-Utility):
+
+- `recursive` – `true`/`false` Include all required components recursively.
+- `sort` – `true`/`false` Sort components by dependency order.
+- `parts` – an _Array_ of part names: return only specified components having the parts.
+- `fillRequirements` – `true`/`false` If true, will add `requiredComponents` property to every component in the result. This property will be an _Object_ with keys for requirement names and values for _component objects_.
+
+
+### Component Object
+
+Example:
+
+```javascript
+{
+    name:   "/path/to/your/component",
+    parts: [ partObject,... ]
+}
+```
+
+### Part Object
+
+```javascript
+{
+    offset:     12,
+    length:     123,
+    fileName:   "/path/to/your/component.mpc",
+    partName:   "yourPart",
+    content:    "your part content will be here"
+}
+```
+
