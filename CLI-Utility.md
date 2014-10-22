@@ -2,6 +2,12 @@
 
     mpc [OPTIONS] DIR/FILE [DIR/FILE...]
 
+### Description
+
+**mpc** extracts information about Multi-Part Components from files and directories.
+
+It can filter components by parts they have. **mpc** understands the _requirements_ part and can sort components by dependency order, include requirements into results. You can also execute simple operations on the matched components, e.g. concatecate their part contents.
+
 ### Options
 
     -a / --all             Include all files (not only *.mpc).
