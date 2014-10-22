@@ -135,6 +135,8 @@ Example:
 
 ### Part Object
 
+Example:
+
 ```javascript
 {
     offset:     12,
