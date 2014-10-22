@@ -1,4 +1,4 @@
-### Usage
+##  Usage
 
 First install the _mpc_ package with npm:
 
@@ -15,9 +15,9 @@ var directory =  "/path/to/your/project";
 var components = mpc.parseDir( directory );
 ```
 
-### API
+##  API
 
-#### mpc( options, ...args )
+### mpc( options, ...args )
 
 - `options` – parser options _Object_.
 - The rest of the arguments should be file and directory names (_strings_).
@@ -25,7 +25,7 @@ var components = mpc.parseDir( directory );
 Returns an _Array_ of _components_.
 
 
-#### mpc.parseAll( list, options )
+### mpc.parseAll( list, options )
 
 - `list` – an _Array_ of file and directory names.
 - `options` – optional parser options _Object_.
@@ -33,7 +33,7 @@ Returns an _Array_ of _components_.
 Returns an _Array_ of _components_.
 
 
-#### mpc.parseFile( fileName, options )
+### mpc.parseFile( fileName, options )
 
 - `fileName` – _string_.
 - `options` – optional parser options _Object_.
@@ -41,7 +41,7 @@ Returns an _Array_ of _components_.
 Returns an _Array_ of _components_ (with one element in this case).
 
 
-#### mpc.parseDir( dirName, options )
+### mpc.parseDir( dirName, options )
 
 - `dirName` – _string_ (directory name ).
 - `options` – optional parser options _Object_.
@@ -49,7 +49,7 @@ Returns an _Array_ of _components_ (with one element in this case).
 Returns an _Array_ of _components_ found in the directory.
 
 
-#### mpc.parseComponent( path, options )
+### mpc.parseComponent( path, options )
 
 - `path` – _string_ component file name without the extension.
 - `options` – optional parser options _Object_.
@@ -57,7 +57,7 @@ Returns an _Array_ of _components_ found in the directory.
 Returns an _Array_ of _components_ (with 0-1 elements in this case).
 
 
-#### mpc.getParts( component, partName )
+### mpc.getParts( component, partName )
 
 - `component` – _component_ _Object_.
 - `partName` – _string_ part name.
@@ -65,7 +65,7 @@ Returns an _Array_ of _components_ (with 0-1 elements in this case).
 Returns an _Array_ or _part objects_ (there can be multiple parts with the same name in an MPC file).
 
 
-#### mpc.getPartContent( component, partName )
+### mpc.getPartContent( component, partName )
 
 - `component` – _component_ _Object_.
 - `partName` – _string_ part name.
@@ -73,7 +73,7 @@ Returns an _Array_ or _part objects_ (there can be multiple parts with the same 
 Returns contents of the first part with the name in the component (_string_).
 
 
-#### mpc.hasPart( component, partName )
+### mpc.hasPart( component, partName )
 
 - `component` – _component_ _Object_.
 - `partName` – _string_ part name.
@@ -81,7 +81,7 @@ Returns contents of the first part with the name in the component (_string_).
 Returns `true` if the component has a part with the provided name, `false` otherwise.
 
 
-#### mpc.hasParts( component, partNames )
+### mpc.hasParts( component, partNames )
 
 - `component` – _component_ _Object_.
 - `partNames` – _Array_ of part names.
@@ -89,7 +89,7 @@ Returns `true` if the component has a part with the provided name, `false` other
 Returns `true` if the component has at least one part from the `partNames` Array.
 
 
-#### mpc.getRequirements( component )
+### mpc.getRequirements( component )
 
 - `component` – _component_ _Object_.
 
@@ -100,7 +100,7 @@ Returns an _Object_ with keys for requirement _import names_ and values for full
 ```
 
 
-#### mpc.getExports( component )
+### mpc.getExports( component )
 
 - `component` – _component_ _Object_.
 
