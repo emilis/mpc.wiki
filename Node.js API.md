@@ -1,5 +1,13 @@
 ### Usage
 
+First install the _mpc_ package with npm:
+
+```bash
+npm install mpc --save
+```
+
+Then you can use it in your project code:
+
 ```javascript
 var mpc =        require( "mpc" );
 
