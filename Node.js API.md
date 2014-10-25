@@ -73,6 +73,14 @@ Returns an _Array_ or _part objects_ (there can be multiple parts with the same 
 Returns contents of the first part with the name in the component (_string_).
 
 
+### mpc.findPartContent( component, partNames )
+
+- `component` – _component_ _Object_.
+- `partNames` – _Array_ of _string_ part names.
+
+Returns contents of the first part from _partNames_ that exists in _component_.
+
+
 ### mpc.hasPart( component, partName )
 
 - `component` – _component_ _Object_.
