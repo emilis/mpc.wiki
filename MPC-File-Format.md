@@ -80,6 +80,7 @@ A _component URL_ can be one of:
     1. a _finder name_ (e.g. `npm`, `github`, `bower`)
     1. followed by a column character `:`,
     1. and followed by a string identifying the component which is passed to the relevant finder.
+    
     (e.g. `bower:jquery`).
 
 ### Exports part
