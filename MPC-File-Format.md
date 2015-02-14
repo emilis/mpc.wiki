@@ -1,4 +1,4 @@
-_Working draft **1.0**._
+_Working draft **1.1**._
 
 ## Preface
 
@@ -62,15 +62,25 @@ It is recommended that multi-part components expose their interdependencies in a
 This part will consist of lines. Each line can be one of:
 
 * an empty line (these will be ignored),
-* a line containing a _component name_ relative to the file that is being parsed,
+* a line containing a _component URL_ (except _finder_ URLs – see below),
 * a line containing
     1. _import name_ for the component,
     1. followed by a column character `:`,
-    1. and followed by the _component name_ relative to the file that is being parsed.
+    1. and followed by the _component URL_ relative to the file that is being parsed.
 
-#### Component name
+#### Component URL
 
-A component name is basicly a file name without the extension.
+A _component URL_ can be one of:
+
+* an absolute filesystem path without an extension (e.g. `/path/to/component`),
+* a relative filesystem path without an extension (e.g. `./sibling`, `../uncle`),
+* a filesystem path in the _includePath_ without an extension (e.g. `path/to/component`),
+* a schemaless URL (e.g. `//example.org/path/to/component )
+* a _finder_ URL consisting of:
+    1. a _finder name_ (e.g. `npm`, `github`, `bower`)
+    1. followed by a column character `:`,
+    1. and followed by a string identifying the component which is passed to the relevant finder.
+    (e.g. `bower:jquery`).
 
 ### Exports part
 
