@@ -89,9 +89,10 @@ Returns `true` if the component has a part with the provided name, `false` other
 Returns `true` if the component has at least one part from the `partNames` Array.
 
 
-### mpc.getRequirements( component )
+### mpc.getRequirements( component, options )
 
 - `component` – _component_ _Object_.
+- `options` – optional parser options _Object_.
 
 Returns an _Object_ with keys for requirement _import names_ and values for full paths to required components, e.g.:
 
@@ -118,6 +119,7 @@ An _Object_ with keys similar to the options of the [command-line utility](CLI-U
 
 - `recursive` – `true`/`false` Include all required components recursively.
 - `sort` – `true`/`false` Sort components by dependency order.
+- `includePath` – an _Array_ of directory paths: Look for dependencies in these directories.
 - `parts` – an _Array_ of part names: return only specified components having the parts.
 - `fillRequirements` – `true`/`false` If true, will add `requiredComponents` property to every component in the result. This property will be an _Object_ with keys for requirement names and values for _component objects_.
 
